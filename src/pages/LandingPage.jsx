@@ -41,7 +41,7 @@ export default function LandingPage() {
 
       {/* Footer */}
       <footer className="py-6 text-center text-gray-500 mt-auto">
-        &copy; {new Date().getFullYear()} Vic Movies Hub. All rights reserved.
+        &copy; {new Date().getFullYear()} Val Movies Hub. All rights reserved.
       </footer>
     </SC.Main7>
   );

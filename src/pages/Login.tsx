@@ -50,7 +50,7 @@ export default function LogIn() {
       <div className="bg-container text-light-text py-8 px-3 lg:rounded-2xl shadow-md w-full max-w-md min-h-screen flex flex-col text-center">
         <span className=" flex justify-between items-center p-4 mb-5">
           <h2 className="text-[16px] text-left font-semibold">
-            Vic Movies Zone
+            Val Movies Zone
           </h2>
           <Link to={''}>
             <img src={logo} alt="" className="h-10" />
